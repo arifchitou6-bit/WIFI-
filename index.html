@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHITOU GAME ZONE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CHITOU GAME ZONE</div>
+
+  <nav>
+    <a href="#offers">Offres</a>
+    <a href="#vip">VIP</a>
+    <a href="#location">Localisation</a>
+    <a href="#" onclick="openAdmin()">Admin</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>CHITOU GAME ZONE</h1>
+  <p>WiFi • Gaming • Cyber Zone Premium</p>
+  <button onclick="scrollTo('offers')">Découvrir</button>
+</section>
+
+<!-- OFFRES -->
+<section id="offers" class="section">
+  <h2>Offres WiFi</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>1H</h3>
+      <p>500 FCFA</p>
+      <button onclick="buy(500)">Acheter</button>
+    </div>
+
+    <div class="card">
+      <h3>2H</h3>
+      <p>800 FCFA</p>
+      <button onclick="buy(800)">Acheter</button>
+    </div>
+
+    <div class="card">
+      <h3>1 Jour</h3>
+      <p>2000 FCFA</p>
+      <button onclick="buy(2000)">Acheter</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- VIP -->
+<section id="vip" class="section vip">
+  <h2>💎 CLUB VIP</h2>
+  <p>Deviens VIP et gagne -20% automatique</p>
+
+  <div class="vip-box">
+    <ul>
+      <li>🔥 -20% sur toutes les offres</li>
+      <li>⚡ Connexion prioritaire</li>
+      <li>🎮 Zone gaming premium</li>
+      <li>💰 Offres exclusives</li>
+    </ul>
+
+    <button onclick="becomeVIP()">Activer VIP</button>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" class="section dark">
+  <h2>📍 Localisation</h2>
+  <p>Parakou - CHITOU GAME ZONE</p>
+
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18..."
+  height="200"></iframe>
+</section>
+
+<!-- ADMIN PANEL -->
+<div id="admin" class="admin">
+  <h2>📊 ADMIN DASHBOARD</h2>
+  <p>Ventes enregistrées :</p>
+  <div id="sales"></div>
+  <button onclick="closeAdmin()">Fermer</button>
+</div>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/2290152777618" target="_blank">💬</a>
+
+<!-- PAYMENT MODAL -->
+<div id="payment" class="modal">
+  <div class="box">
+    <h3>Paiement Mobile Money</h3>
+
+    <select id="operator">
+      <option>MTN Money</option>
+      <option>Moov Money</option>
+    </select>
+
+    <input id="phone" placeholder="Numéro">
+    
+    <button onclick="confirmPay()">Confirmer</button>
+    <button onclick="closePay()">Annuler</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
